@@ -1,0 +1,9 @@
+{
+  "name": "Aarogya One Clinic",
+  "short_name": "Aarogya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f7f8",
+  "theme_color": "#0d6f75",
+  "description": "Clinic, doctors and diagnostics website concept."
+}

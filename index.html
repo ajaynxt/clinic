@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aarogya One Clinic | Doctors, Diagnostics & Appointments</title>
+  <meta name="description" content="A premium photo-first clinic website concept with departments, doctors, diagnostics, timings and WhatsApp appointment booking.">
+  <meta name="keywords" content="clinic website, doctor website, hospital website, appointment booking website, AJAYNXT">
+  <meta name="author" content="AJAYNXT">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0d6f75">
+  <link rel="canonical" href="https://clinic.ajaynxt.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aarogya One Clinic">
+  <meta property="og:description" content="Clear care information and simple appointment requests.">
+  <meta property="og:url" content="https://clinic.ajaynxt.com/">
+  <meta property="og:image" content="https://images.pexels.com/photos/5452201/pexels-photo-5452201.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebSite",
+        "@id":"https://clinic.ajaynxt.com/#website",
+        "url":"https://clinic.ajaynxt.com/",
+        "name":"Aarogya One Clinic",
+        "publisher":{"@id":"https://clinic.ajaynxt.com/#clinic"}
+      },
+      {
+        "@type":"MedicalClinic",
+        "@id":"https://clinic.ajaynxt.com/#clinic",
+        "name":"Aarogya One Clinic",
+        "url":"https://clinic.ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "priceRange":"₹₹",
+        "areaServed":"India",
+        "medicalSpecialty":["PrimaryCare","Cardiovascular","Dermatologic","Pediatric"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="emergency-bar">
+  <div class="shell">
+    <span>For severe breathing difficulty, chest pain, major injury or other emergencies, contact local emergency services immediately.</span>
+    <button id="emergencyClose" aria-label="Close emergency notice">×</button>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="Aarogya One home">
+      <span class="brand-mark">+</span>
+      <span><strong>AAROGYA ONE</strong><small>CLINIC · DIAGNOSTICS · CARE</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#departments">Departments</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#diagnostics">Diagnostics</a>
+      <a href="#timings">Timings</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#appointment">Book Appointment</a>
+  </div>
+</header>
+
+<aside class="customizer">
+  <button class="customizer-toggle" id="customizerToggle">Customize</button>
+  <div class="customizer-panel" id="customizerPanel">
+    <section><h3>Hero Styles</h3><div class="style-list" id="styleList"></div><button class="wide-control" id="lockStyle">Lock Style</button></section>
+    <section>
+      <h3>Color Library</h3>
+      <input id="colorSearch" type="search" placeholder="Search color or enter #HEX">
+      <div class="color-list" id="colorList"></div>
+      <div class="control-grid"><input id="colorPicker" type="color" value="#0d6f75"><button id="lockColor">Lock Color</button></div>
+    </section>
+    <section><h3>Text Library</h3><div class="text-list" id="textList"></div><button class="wide-control" id="lockText">Lock Text</button></section>
+    <section>
+      <h3>Font Library</h3>
+      <input id="fontSearch" type="search" placeholder="Search font">
+      <select id="fontSelect">
+        <option value="Inter, Arial, sans-serif">Inter</option>
+        <option value="Manrope, Arial, sans-serif">Manrope</option>
+        <option value="'Trebuchet MS', Arial, sans-serif">Trebuchet</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="Arial, sans-serif">Arial</option>
+      </select>
+      <button class="wide-control" id="lockFont">Lock Font</button>
+    </section>
+    <section class="control-grid"><button id="themeToggle">Dark Mode</button><button id="autoToggle">Pause Auto</button></section>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="hero hero-01" id="home">
+    <div class="hero-image" id="heroImage"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content shell">
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroKicker">Doctors · Diagnostics · Everyday Care</span>
+        <h1 id="heroTitle">Care That Starts With Listening.</h1>
+        <p id="heroText">Clear information, practical support and simple appointments.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#appointment">Book Appointment</a>
+          <a class="button outline" href="#departments">View Departments</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-style-bar">
+      <button id="previousStyle" aria-label="Previous hero">‹</button>
+      <div id="styleDots"></div>
+      <button id="nextStyle" aria-label="Next hero">›</button>
+      <span id="styleName">01 · Calm Consultation</span>
+    </div>
+  </section>
+
+  <section class="quick-strip">
+    <div class="shell">
+      <span>Same-day request</span><span>General medicine</span><span>Specialist consultation</span><span>Diagnostics</span><span>WhatsApp appointment</span>
+    </div>
+  </section>
+
+  <section class="section shell" id="departments">
+    <div class="section-heading reveal">
+      <div><span class="eyebrow">Departments</span><h2>Choose the right starting point</h2></div>
+      <p>Short descriptions help patients understand where to begin without making a diagnosis online.</p>
+    </div>
+    <div class="department-grid" id="departmentGrid"></div>
+  </section>
+
+  <section class="section doctors-section" id="doctors">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Doctors</span><h2>Meet the care team</h2></div>
+        <p>Concept profiles only. Replace names, qualifications, registration details and schedules with verified information.</p>
+      </div>
+      <div class="doctor-grid" id="doctorGrid"></div>
+    </div>
+  </section>
+
+  <section class="section diagnostics-section" id="diagnostics">
+    <div class="shell diagnostics-grid">
+      <div class="diagnostics-photo reveal"></div>
+      <div class="reveal">
+        <span class="eyebrow">Diagnostics</span>
+        <h2>Tests explained before the visit</h2>
+        <p>Show preparation, sample timing, report availability and referral requirements clearly.</p>
+        <div class="diagnostic-list">
+          <span>Routine blood tests</span><span>ECG</span><span>Ultrasound coordination</span><span>Health check packages</span><span>Sample collection note</span><span>Report timeline</span>
+        </div>
+        <button class="button primary" id="diagnosticEnquiry">Ask About a Test</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section timings-section" id="timings">
+    <div class="shell timings-grid">
+      <div class="reveal">
+        <span class="eyebrow">Clinic Timings</span>
+        <h2>Plan the visit without calling twice</h2>
+        <p>Department and doctor schedules should be verified daily in production.</p>
+      </div>
+      <div class="timing-card reveal">
+        <div><span>Monday–Friday</span><strong>8:00 AM–8:00 PM</strong></div>
+        <div><span>Saturday</span><strong>8:00 AM–6:00 PM</strong></div>
+        <div><span>Sunday</span><strong>9:00 AM–1:00 PM</strong></div>
+        <div><span>Diagnostics</span><strong>7:30 AM–5:00 PM</strong></div>
+        <small>Illustrative timings only. Appointment confirmation is required.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="section patient-section">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Before Your Visit</span><h2>Bring the details that help the consultation</h2></div>
+      </div>
+      <div class="patient-grid">
+        <article class="reveal"><b>01</b><h3>Previous Records</h3><p>Recent prescriptions, reports and discharge summaries.</p></article>
+        <article class="reveal"><b>02</b><h3>Medication List</h3><p>Names, doses and allergies where known.</p></article>
+        <article class="reveal"><b>03</b><h3>Identity & Insurance</h3><p>Bring documents required by the clinic or insurer.</p></article>
+        <article class="reveal"><b>04</b><h3>Questions</h3><p>Note symptoms, duration and important concerns.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section appointment-section" id="appointment">
+    <div class="shell appointment-grid">
+      <div class="reveal">
+        <span class="eyebrow">Appointment Request</span>
+        <h2>Share the basics. Confirm the slot on WhatsApp.</h2>
+        <p>This form does not provide medical advice or confirm availability automatically.</p>
+        <div class="appointment-points">
+          <span>Department</span><span>Preferred date</span><span>Time window</span><span>Visit type</span>
+        </div>
+      </div>
+      <form class="appointment-form reveal" id="appointmentForm">
+        <label>Patient Name<input name="name" required></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Department<select name="department"><option>General Medicine</option><option>Cardiology</option><option>Dermatology</option><option>Paediatrics</option><option>Orthopaedics</option><option>Diagnostics</option></select></label>
+        <label>Visit Type<select name="visit"><option>New Consultation</option><option>Follow-up</option><option>Diagnostic Test</option><option>Health Check</option></select></label>
+        <label>Preferred Date<input name="date" type="date" required></label>
+        <label>Preferred Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+        <label class="full">Brief Note<textarea name="notes" rows="4" placeholder="Reason for visit. Do not share highly sensitive information here."></textarea></label>
+        <button class="button primary full" type="submit">Request on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section location-section">
+    <div class="shell location-grid">
+      <article class="location-card reveal">
+        <span class="eyebrow">Visit the Clinic</span>
+        <h2>Directions, parking and access</h2>
+        <p>Replace this concept block with the verified address, map link, parking details and accessibility information.</p>
+        <div class="location-list">
+          <span><b>Phone</b> +91 99295 62585</span>
+          <span><b>Reception</b> 8:00 AM–8:00 PM</span>
+          <span><b>Emergency</b> Contact local emergency services</span>
+        </div>
+        <a class="button primary" href="https://wa.me/919929562585">Ask for Directions</a>
+      </article>
+      <div class="map-art reveal"><i></i><i></i><i></i><b>AAROGYA ONE</b></div>
+    </div>
+  </section>
+
+  <section class="section faq-section">
+    <div class="shell faq-grid">
+      <div class="reveal"><span class="eyebrow">Frequently Asked</span><h2>Before booking</h2></div>
+      <div class="faq-list reveal">
+        <details><summary>Is the appointment confirmed after submitting?</summary><p>No. The form creates a WhatsApp request. The clinic must confirm the doctor, date and time.</p></details>
+        <details><summary>Can the website diagnose symptoms?</summary><p>No. Online information cannot replace an examination by a qualified healthcare professional.</p></details>
+        <details><summary>What should I do in an emergency?</summary><p>Contact local emergency services or go to the nearest emergency department immediately.</p></details>
+        <details><summary>Are the doctors and timings real?</summary><p>No. This is a portfolio concept. Replace every doctor, qualification, timing, service and policy with verified information.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="shell contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Built by AJAYNXT</span>
+        <h2>Turn patient searches into organised appointment requests</h2>
+        <p>Photo-first trust with compact department, timing and appointment information.</p>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <label>Name<input name="name" required></label>
+        <label>Clinic / Hospital<input name="business"></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Business Type<select name="type"><option>Clinic</option><option>Hospital</option><option>Doctor Practice</option><option>Diagnostic Centre</option><option>Dental Clinic</option></select></label>
+        <label class="full">Requirement<textarea name="message" rows="5"></textarea></label>
+        <button class="button primary full" type="submit">Send Website Enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell footer-grid">
+    <div><a class="brand" href="#home"><span class="brand-mark">+</span><span><strong>AAROGYA ONE</strong><small>CLINIC · DIAGNOSTICS · CARE</small></span></a><p>Photo-first clinic website concept by AJAYNXT.</p></div>
+    <div><strong>Explore</strong><a href="#departments">Departments</a><a href="#doctors">Doctors</a><a href="#appointment">Appointment</a></div>
+    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+  </div>
+  <div class="shell footer-bottom">Concept content only. Replace doctors, qualifications, services, timings, address and policies with verified information.</div>
+</footer>
+
+<div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="#departments">Services</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#appointment">Book</a></div>
+
+<script src="script.js"></script>
+</body>
+</html>
