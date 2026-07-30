@@ -3,47 +3,197 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Aarogya One Clinic | Doctors, Diagnostics & Appointments</title>
-  <meta name="description" content="A premium photo-first clinic website concept with departments, doctors, diagnostics, timings and WhatsApp appointment booking.">
+  <title>Aarogya One Clinic | Fictional Healthcare Website Concept by AJAYNXT</title>
+  <meta name="description" content="Aarogya One Clinic is a fictional clinic, diagnostics and appointment website concept designed and developed by AJAYNXT. Not a real clinic, hospital, doctor, diagnostic centre or appointment service. This website does not provide medical advice. Official AJAYNXT contact: +91 99295 62585, Instagram @ajay_nxt_.">
   <meta name="keywords" content="clinic website, doctor website, hospital website, appointment booking website, AJAYNXT">
-  <meta name="author" content="AJAYNXT">
-  <meta name="robots" content="index, follow">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0d6f75">
   <link rel="canonical" href="https://clinic.ajaynxt.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Aarogya One Clinic">
-  <meta property="og:description" content="Clear care information and simple appointment requests.">
+  <meta property="og:title" content="Aarogya One Clinic | Fictional Healthcare Website Concept by AJAYNXT">
+  <meta property="og:description" content="A fictional clinic, diagnostics and appointment website concept created by AJAYNXT. Not a real healthcare provider or medical-advice service.">
   <meta property="og:url" content="https://clinic.ajaynxt.com/">
+  <meta property="og:site_name" content="AJAYNXT · Aarogya One Clinic Demo">
   <meta property="og:image" content="https://images.pexels.com/photos/5452201/pexels-photo-5452201.jpeg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aarogya One Clinic | AJAYNXT Healthcare Demo">
+  <meta name="twitter:description" content="A fictional clinic and appointment website concept designed by AJAYNXT.">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@graph":[
-      {
-        "@type":"WebSite",
-        "@id":"https://clinic.ajaynxt.com/#website",
-        "url":"https://clinic.ajaynxt.com/",
-        "name":"Aarogya One Clinic",
-        "publisher":{"@id":"https://clinic.ajaynxt.com/#clinic"}
-      },
-      {
-        "@type":"MedicalClinic",
-        "@id":"https://clinic.ajaynxt.com/#clinic",
-        "name":"Aarogya One Clinic",
-        "url":"https://clinic.ajaynxt.com/",
-        "telephone":"+91-99295-62585",
-        "priceRange":"₹₹",
-        "areaServed":"India",
-        "medicalSpecialty":["PrimaryCare","Cardiovascular","Dermatologic","Pediatric"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ajaynxt.com/#organization",
+      "name": "AJAYNXT",
+      "alternateName": "AJAY NXT",
+      "url": "https://ajaynxt.com/",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "founder": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ajaynxt.com/#ajay-saini",
+      "name": "Ajay Saini",
+      "url": "https://ajaynxt.com/",
+      "jobTitle": "Website Designer and Developer",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "worksFor": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://clinic.ajaynxt.com/#website",
+      "url": "https://clinic.ajaynxt.com/",
+      "name": "Aarogya One Clinic",
+      "description": "A fictional healthcare website portfolio concept created by AJAYNXT.",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://clinic.ajaynxt.com/#creativework",
+      "name": "Aarogya One Clinic Website Concept",
+      "url": "https://clinic.ajaynxt.com/",
+      "description": "A fictional clinic, doctor profiles, diagnostics, timings and appointment-request website concept designed and developed by AJAYNXT for portfolio demonstration.",
+      "genre": "Healthcare and clinic web design",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    }
+  ]
+}
   </script>
+
+  <style id="ajaynxt-clinic-demo-styles">
+    .ajaynxt-demo-notice{
+      position:fixed;
+      inset:0 0 auto 0;
+      z-index:10000;
+      min-height:34px;
+      padding:8px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      background:rgba(5,37,42,.98);
+      border-bottom:1px solid rgba(13,111,117,.48);
+      color:rgba(255,255,255,.78);
+      font-family:Inter,Arial,sans-serif;
+      font-size:10px;
+      font-weight:600;
+      letter-spacing:.10em;
+      text-align:center;
+      text-transform:uppercase;
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+    }
+    .ajaynxt-demo-notice a{
+      color:#69d8d7;
+      font-weight:900;
+      text-decoration:none;
+      letter-spacing:.14em;
+    }
+    .ajaynxt-demo-notice a:hover{color:#fff}
+    .ajaynxt-demo-notice i{
+      width:3px;
+      height:3px;
+      flex:0 0 auto;
+      border-radius:50%;
+      background:#69d8d7;
+    }
+    .ajaynxt-demo-notice strong{
+      color:#fff;
+      font-size:9px;
+      font-weight:700;
+    }
+    body{padding-top:34px}
+    .site-header{top:34px!important}
+    .emergency-bar{position:relative!important;top:auto!important}
+    .demo-identity-note{
+      margin-top:18px;
+      padding:13px 15px;
+      border-left:3px solid var(--accent,#0d6f75);
+      border-radius:0 12px 12px 0;
+      background:rgba(13,111,117,.09);
+      color:inherit;
+      font-size:12px;
+      line-height:1.65;
+    }
+    .official-ajaynxt-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px;
+      margin-top:20px;
+    }
+    .official-ajaynxt-links a{
+      display:inline-flex;
+      align-items:center;
+      min-height:40px;
+      padding:9px 13px;
+      border:1px solid rgba(13,111,117,.28);
+      border-radius:999px;
+      color:inherit;
+      text-decoration:none;
+      font-size:11px;
+      font-weight:800;
+    }
+    .official-ajaynxt-links a:hover{
+      border-color:var(--accent,#0d6f75);
+      color:var(--accent,#0d6f75);
+    }
+    @media(max-width:700px){
+      .ajaynxt-demo-notice{
+        min-height:42px;
+        padding:7px 10px;
+        gap:5px;
+        flex-wrap:wrap;
+        line-height:1.35;
+        font-size:8px;
+        letter-spacing:.07em;
+      }
+      .ajaynxt-demo-notice strong{
+        width:100%;
+        font-size:7px;
+      }
+      .ajaynxt-demo-notice i{display:none}
+      body{padding-top:42px}
+      .site-header{top:42px!important}
+    }
+  </style>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+
+<div class="ajaynxt-demo-notice" role="note" aria-label="Demo website notice">
+  <span>This is a demo website concept by</span>
+  <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT</a>
+  <i aria-hidden="true"></i>
+  <strong>Not a real clinic, hospital, doctor, diagnostic centre or appointment service</strong>
+</div>
+
 
 <div class="emergency-bar">
   <div class="shell">
@@ -67,7 +217,7 @@
       <a href="#appointment">Appointment</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-cta" href="#appointment">Book Appointment</a>
+    <a class="nav-cta" href="#appointment">Open Demo Appointment</a>
   </div>
 </header>
 
@@ -209,7 +359,7 @@
         <label>Preferred Date<input name="date" type="date" required></label>
         <label>Preferred Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
         <label class="full">Brief Note<textarea name="notes" rows="4" placeholder="Reason for visit. Do not share highly sensitive information here."></textarea></label>
-        <button class="button primary full" type="submit">Request on WhatsApp</button>
+        <button class="button primary full" type="submit">Send Demo Appointment Enquiry</button>
       </form>
     </div>
   </section>
@@ -221,11 +371,11 @@
         <h2>Directions, parking and access</h2>
         <p>Replace this concept block with the verified address, map link, parking details and accessibility information.</p>
         <div class="location-list">
-          <span><b>Phone</b> +91 99295 62585</span>
+          <span><b>AJAYNXT Contact</b> +91 99295 62585</span>
           <span><b>Reception</b> 8:00 AM–8:00 PM</span>
           <span><b>Emergency</b> Contact local emergency services</span>
         </div>
-        <a class="button primary" href="https://wa.me/919929562585">Ask for Directions</a>
+        <a class="button primary" href="https://wa.me/919929562585?text=Hello%20AJAYNXT%2C%20I%20am%20viewing%20the%20Aarogya%20One%20Clinic%20demo." target="_blank" rel="noopener">Contact AJAYNXT</a>
       </article>
       <div class="map-art reveal"><i></i><i></i><i></i><b>AAROGYA ONE</b></div>
     </div>
@@ -249,6 +399,16 @@
         <span class="eyebrow">Built by AJAYNXT</span>
         <h2>Turn patient searches into organised appointment requests</h2>
         <p>Photo-first trust with compact department, timing and appointment information.</p>
+        <div class="demo-identity-note">
+          <strong>Demo notice:</strong> Aarogya One Clinic is a fictional portfolio concept. It is not a real clinic, hospital, doctor practice, diagnostic centre, emergency service or live appointment system. This website does not diagnose conditions or provide medical advice.
+        </div>
+        <div class="official-ajaynxt-links" aria-label="Official AJAYNXT contact details">
+          <a href="tel:+919929562585">Call · +91 99295 62585</a>
+          <a href="https://wa.me/919929562585" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:ajayx3neha@gmail.com">Email</a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">Instagram · @ajay_nxt_</a>
+        </div>
+
       </div>
       <form class="contact-form reveal" id="contactForm">
         <label>Name<input name="name" required></label>
@@ -266,9 +426,14 @@
   <div class="shell footer-grid">
     <div><a class="brand" href="#home"><span class="brand-mark">+</span><span><strong>AAROGYA ONE</strong><small>CLINIC · DIAGNOSTICS · CARE</small></span></a><p>Photo-first clinic website concept by AJAYNXT.</p></div>
     <div><strong>Explore</strong><a href="#departments">Departments</a><a href="#doctors">Doctors</a><a href="#appointment">Appointment</a></div>
-    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+    <div><strong>AJAYNXT</strong>
+      <a href="https://ajaynxt.com">ajaynxt.com</a>
+      <a href="tel:+919929562585">+91 99295 62585</a>
+      <a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a>
+      <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">@ajay_nxt_</a>
+    </div>
   </div>
-  <div class="shell footer-bottom">Concept content only. Replace doctors, qualifications, services, timings, address and policies with verified information.</div>
+  <div class="shell footer-bottom">Fictional concept website only. Not a real clinic or medical service. Replace doctors, qualifications, services, timings, address and policies with verified client information before commercial use.</div>
 </footer>
 
 <div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="#departments">Services</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#appointment">Book</a></div>
